@@ -363,17 +363,69 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   align-items: center;
   list-style: none;
-  gap: 1.8rem;
+  gap: 1.35rem;
 }
 
 .nav-link {
   text-decoration: none;
   color: var(--silver-base);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 500;
   transition: color var(--transition-fast);
   position: relative;
   padding: 0.3rem 0;
+  white-space: nowrap;
+}
+
+.nav-link-pdf {
+  color: var(--cyan-primary);
+  font-weight: 700;
+}
+
+.nav-licitaradar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 9999px;
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: all var(--transition-fast);
+  box-shadow: 0 0 12px rgba(0, 210, 255, 0.14);
+}
+
+.nav-licitaradar::after {
+  display: none;
+}
+
+.nav-licitaradar .nav-radar-icon {
+  color: var(--cyan-primary);
+  flex-shrink: 0;
+}
+
+.nav-licitaradar:hover {
+  background: rgba(0, 210, 255, 0.18);
+  border-color: var(--cyan-primary);
+  color: var(--white);
+  box-shadow: 0 0 18px rgba(0, 210, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+.nav-badge-new {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.42rem;
+  border-radius: 9999px;
+  background: var(--cyan-primary);
+  color: var(--bg-darkest);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.25;
 }
 
 .nav-link::after {
@@ -403,8 +455,8 @@ h1, h2, h3, h4, h5, h6 {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.65rem 1.35rem;
-  font-size: 0.9rem;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--bg-darkest);
   background: var(--grad-btn);
@@ -414,6 +466,8 @@ h1, h2, h3, h4, h5, h6 {
   transition: all var(--transition-fast);
   box-shadow: var(--shadow-glow-cyan-sm);
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-cta-btn:hover {
@@ -753,6 +807,370 @@ h1, h2, h3, h4, h5, h6 {
 .floating-badge .fb-content strong {
   font-size: 0.825rem;
   color: var(--white);
+}
+
+/* ==========================================================================
+   Section: Vitrine SaaS em Destaque — LicitaRadar
+   ========================================================================== */
+.licitaradar-section {
+  position: relative;
+  z-index: 2;
+  padding: 1rem 0 5rem;
+}
+
+.licitaradar-card {
+  position: relative;
+  background: linear-gradient(135deg, rgba(14, 28, 62, 0.92) 0%, rgba(8, 17, 36, 0.96) 55%, rgba(5, 11, 26, 0.98) 100%);
+  border: 1px solid rgba(0, 210, 255, 0.42);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6), 0 0 35px rgba(0, 210, 255, 0.16);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  overflow: hidden;
+  transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.licitaradar-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, #00d2ff 30%, #e2e8f0 50%, #00d2ff 70%, transparent 100%);
+}
+
+.licitaradar-card:hover {
+  border-color: rgba(0, 210, 255, 0.65);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.65), 0 0 45px rgba(0, 210, 255, 0.24);
+}
+
+.licitaradar-bg-glow {
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.18) 0%, rgba(0, 119, 255, 0.06) 50%, transparent 72%);
+  pointer-events: none;
+}
+
+.licitaradar-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.licitaradar-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.licitaradar-badge {
+  margin-bottom: 0;
+}
+
+.licitaradar-product-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--silver-base);
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: rgba(203, 213, 225, 0.07);
+  border: 1px solid var(--silver-border);
+}
+
+.licitaradar-title {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.licitaradar-desc {
+  font-size: 1.05rem;
+  color: var(--silver-base);
+  line-height: 1.7;
+  margin-bottom: 1.75rem;
+  max-width: 640px;
+}
+
+.licitaradar-desc strong {
+  color: var(--white);
+}
+
+.licitaradar-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 2.1rem;
+}
+
+.licitaradar-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.96rem;
+  color: var(--white-soft);
+  line-height: 1.5;
+}
+
+.lr-feature-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: rgba(0, 210, 255, 0.12);
+  border: 1px solid rgba(0, 210, 255, 0.3);
+  color: var(--cyan-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 12px rgba(0, 210, 255, 0.15);
+}
+
+.licitaradar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem 1.75rem;
+}
+
+.licitaradar-cta {
+  padding: 0.95rem 1.85rem;
+}
+
+.licitaradar-cta:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.licitaradar-wa-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--silver-base);
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 500;
+  padding: 0.4rem 0.2rem;
+  border-bottom: 1px dashed rgba(203, 213, 225, 0.35);
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.licitaradar-wa-link svg {
+  color: #25d366;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.licitaradar-wa-link:hover {
+  color: var(--white);
+  border-color: var(--cyan-primary);
+}
+
+.licitaradar-wa-link:hover svg {
+  transform: scale(1.1);
+}
+
+/* Right Column Radar Preview Panel */
+.licitaradar-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.lr-panel {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(5, 10, 24, 0.78);
+  border: 1px solid rgba(0, 210, 255, 0.28);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 16px 35px rgba(0, 0, 0, 0.45);
+}
+
+.lr-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--silver-border);
+}
+
+.lr-radar-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.35rem;
+}
+
+.lr-radar-rings {
+  position: relative;
+  width: 152px;
+  height: 152px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lr-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 210, 255, 0.22);
+}
+
+.lr-ring-1 {
+  width: 152px;
+  height: 152px;
+  background: radial-gradient(circle, rgba(0, 210, 255, 0.08) 0%, transparent 70%);
+}
+
+.lr-ring-2 {
+  width: 106px;
+  height: 106px;
+  border-style: dashed;
+}
+
+.lr-ring-3 {
+  width: 62px;
+  height: 62px;
+}
+
+.lr-radar-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(0, 210, 255, 0.34) 0deg, rgba(0, 210, 255, 0.04) 65deg, transparent 90deg);
+  animation: radarSpin 5s linear infinite;
+}
+
+@keyframes radarSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.lr-radar-blip {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan-primary);
+  box-shadow: 0 0 10px var(--cyan-glow);
+  animation: pulseDot 2.2s ease-in-out infinite;
+}
+
+.lr-blip-1 { top: 24px; right: 34px; animation-delay: 0s; }
+.lr-blip-2 { bottom: 32px; left: 26px; animation-delay: 0.7s; }
+.lr-blip-3 { top: 68px; right: 16px; animation-delay: 1.4s; }
+
+.lr-radar-center {
+  position: relative;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.22) 0%, rgba(12, 24, 54, 0.95) 100%);
+  border: 1px solid rgba(0, 210, 255, 0.55);
+  color: var(--cyan-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 18px rgba(0, 210, 255, 0.35);
+}
+
+.lr-radar-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--silver-base);
+}
+
+.lr-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #27c93f;
+  box-shadow: 0 0 8px #27c93f;
+  animation: pulseDot 1.8s ease-in-out infinite;
+}
+
+.lr-preview-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.lr-preview-item {
+  padding: 0.8rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(12, 24, 54, 0.65);
+  border: 1px solid var(--silver-border);
+}
+
+.lr-preview-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.lr-tag-highlight,
+.lr-tag-cyan {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 0.18rem 0.5rem;
+  border-radius: 5px;
+  letter-spacing: 0.04em;
+}
+
+.lr-tag-highlight {
+  background: rgba(0, 210, 255, 0.18);
+  color: var(--cyan-glow);
+  border: 1px solid rgba(0, 210, 255, 0.38);
+}
+
+.lr-tag-cyan {
+  background: rgba(203, 213, 225, 0.1);
+  color: var(--silver-light);
+  border: 1px solid rgba(203, 213, 225, 0.22);
+}
+
+.lr-uf {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--silver-muted);
+}
+
+.lr-preview-item p {
+  font-size: 0.84rem;
+  color: var(--white-soft);
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lr-radar-sweep,
+  .lr-radar-blip,
+  .lr-status-dot {
+    animation: none;
+  }
 }
 
 /* ==========================================================================
@@ -1620,6 +2038,70 @@ textarea.form-control {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (max-width: 1240px) {
+  .nav-menu {
+    gap: 1rem;
+  }
+
+  .nav-link {
+    font-size: 0.875rem;
+  }
+
+  .nav-licitaradar {
+    padding: 0.36rem 0.68rem;
+    font-size: 0.84rem;
+  }
+
+  .site-header-logo {
+    height: 46px;
+    max-width: 215px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .mobile-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 320px;
+    height: 100vh;
+    background: rgba(5, 10, 24, 0.98);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-left: 1px solid var(--silver-border);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.65rem;
+    transition: right var(--transition-normal);
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    padding: 2rem 1.5rem;
+  }
+
+  .nav-menu.open {
+    right: 0;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+  }
+
+  .nav-licitaradar {
+    padding: 0.55rem 1.1rem;
+    font-size: 0.95rem;
+  }
+
+  .nav-cta-btn {
+    display: none;
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -1644,6 +2126,19 @@ textarea.form-control {
 
   .hero-visual {
     margin-top: 1rem;
+  }
+
+  .licitaradar-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .licitaradar-card {
+    padding: 2.25rem;
+  }
+
+  .lr-panel {
+    max-width: 460px;
   }
 
   .about-grid {
@@ -1672,36 +2167,43 @@ textarea.form-control {
     max-width: 195px;
   }
 
-  .mobile-toggle {
-    display: block;
+  .licitaradar-section {
+    padding: 0.5rem 0 3.5rem;
   }
 
-  .nav-menu {
-    position: fixed;
-    top: 0;
-    right: -100%;
-    width: 80%;
-    max-width: 320px;
-    height: 100vh;
-    background: rgba(5, 10, 24, 0.98);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
-    border-left: 1px solid var(--silver-border);
+  .licitaradar-card {
+    padding: 1.75rem 1.35rem;
+    border-radius: 20px;
+  }
+
+  .licitaradar-title {
+    font-size: 1.6rem;
+  }
+
+  .licitaradar-desc {
+    font-size: 0.96rem;
+  }
+
+  .licitaradar-features li {
+    font-size: 0.92rem;
+    align-items: flex-start;
+  }
+
+  .licitaradar-actions {
     flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .licitaradar-cta {
+    width: 100%;
+    text-align: center;
+    padding: 0.95rem 1.25rem;
+  }
+
+  .licitaradar-wa-link {
     justify-content: center;
-    align-items: center;
-    gap: 2rem;
-    transition: right var(--transition-normal);
-    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.8);
-    z-index: 1000;
-  }
-
-  .nav-menu.open {
-    right: 0;
-  }
-
-  .nav-cta-btn {
-    display: none;
+    align-self: center;
   }
 
   .services-grid {
