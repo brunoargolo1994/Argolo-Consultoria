@@ -396,7 +396,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
 }
 
-.nav-licitaradar {
+.nav-licitagps {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -411,16 +411,16 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 12px rgba(0, 210, 255, 0.14);
 }
 
-.nav-licitaradar::after {
+.nav-licitagps::after {
   display: none;
 }
 
-.nav-licitaradar .nav-radar-icon {
+.nav-licitagps .nav-radar-icon {
   color: var(--cyan-primary);
   flex-shrink: 0;
 }
 
-.nav-licitaradar:hover {
+.nav-licitagps:hover {
   background: rgba(0, 210, 255, 0.18);
   border-color: var(--cyan-primary);
   color: var(--white);
@@ -991,15 +991,15 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ==========================================================================
-   Section: Vitrine SaaS em Destaque — LicitaRadar
+   Section: Vitrine SaaS em Destaque — LicitaGPS
    ========================================================================== */
-.licitaradar-section {
+.licitagps-section {
   position: relative;
   z-index: 2;
   padding: 1rem 0 5rem;
 }
 
-.licitaradar-card {
+.licitagps-card {
   position: relative;
   background: linear-gradient(135deg, rgba(14, 28, 62, 0.92) 0%, rgba(8, 17, 36, 0.96) 55%, rgba(5, 11, 26, 0.98) 100%);
   border: 1px solid rgba(0, 210, 255, 0.42);
@@ -1012,7 +1012,7 @@ h1, h2, h3, h4, h5, h6 {
   transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
 }
 
-.licitaradar-card::before {
+.licitagps-card::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1022,12 +1022,12 @@ h1, h2, h3, h4, h5, h6 {
   background: linear-gradient(90deg, transparent 0%, #00d2ff 30%, #e2e8f0 50%, #00d2ff 70%, transparent 100%);
 }
 
-.licitaradar-card:hover {
+.licitagps-card:hover {
   border-color: rgba(0, 210, 255, 0.65);
   box-shadow: 0 26px 60px rgba(0, 0, 0, 0.65), 0 0 45px rgba(0, 210, 255, 0.24);
 }
 
-.licitaradar-bg-glow {
+.licitagps-bg-glow {
   position: absolute;
   top: -120px;
   right: -80px;
@@ -1038,7 +1038,7 @@ h1, h2, h3, h4, h5, h6 {
   pointer-events: none;
 }
 
-.licitaradar-grid {
+.licitagps-grid {
   position: relative;
   z-index: 1;
   display: grid;
@@ -1047,7 +1047,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 3rem;
 }
 
-.licitaradar-badges {
+.licitagps-badges {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -1055,11 +1055,11 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1.25rem;
 }
 
-.licitaradar-badge {
+.licitagps-badge {
   margin-bottom: 0;
 }
 
-.licitaradar-product-tag {
+.licitagps-product-tag {
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
@@ -1072,7 +1072,7 @@ h1, h2, h3, h4, h5, h6 {
   border: 1px solid var(--silver-border);
 }
 
-.licitaradar-title {
+.licitagps-title {
   font-size: clamp(1.75rem, 3vw, 2.4rem);
   font-weight: 800;
   line-height: 1.2;
@@ -1080,7 +1080,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1rem;
 }
 
-.licitaradar-desc {
+.licitagps-desc {
   font-size: 1.05rem;
   color: var(--silver-base);
   line-height: 1.7;
@@ -1088,11 +1088,11 @@ h1, h2, h3, h4, h5, h6 {
   max-width: 640px;
 }
 
-.licitaradar-desc strong {
+.licitagps-desc strong {
   color: var(--white);
 }
 
-.licitaradar-features {
+.licitagps-features {
   list-style: none;
   display: flex;
   flex-direction: column;
@@ -1100,7 +1100,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 2.1rem;
 }
 
-.licitaradar-features li {
+.licitagps-features li {
   display: flex;
   align-items: center;
   gap: 0.85rem;
@@ -1123,22 +1123,22 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 12px rgba(0, 210, 255, 0.15);
 }
 
-.licitaradar-actions {
+.licitagps-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 1.25rem 1.75rem;
 }
 
-.licitaradar-cta {
+.licitagps-cta {
   padding: 0.95rem 1.85rem;
 }
 
-.licitaradar-cta:hover svg {
+.licitagps-cta:hover svg {
   transform: translate(3px, -3px);
 }
 
-.licitaradar-wa-link {
+.licitagps-wa-link {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -1151,23 +1151,23 @@ h1, h2, h3, h4, h5, h6 {
   transition: color var(--transition-fast), border-color var(--transition-fast);
 }
 
-.licitaradar-wa-link svg {
+.licitagps-wa-link svg {
   color: #25d366;
   flex-shrink: 0;
   transition: transform var(--transition-fast);
 }
 
-.licitaradar-wa-link:hover {
+.licitagps-wa-link:hover {
   color: var(--white);
   border-color: var(--cyan-primary);
 }
 
-.licitaradar-wa-link:hover svg {
+.licitagps-wa-link:hover svg {
   transform: scale(1.1);
 }
 
 /* Right Column Radar Preview Panel */
-.licitaradar-visual {
+.licitagps-visual {
   display: flex;
   justify-content: center;
 }
@@ -2129,12 +2129,6 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--cyan-primary);
 }
 
-.channel-icon.instagram {
-  background: rgba(225, 48, 108, 0.15);
-  border: 1px solid rgba(225, 48, 108, 0.3);
-  color: #e1306c;
-}
-
 .channel-details {
   flex-grow: 1;
 }
@@ -2552,12 +2546,12 @@ textarea.form-control {
     gap: 1.65rem;
   }
 
-  .licitaradar-grid {
+  .licitagps-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
 
-  .licitaradar-card {
+  .licitagps-card {
     padding: 2.25rem;
   }
 
@@ -2624,7 +2618,7 @@ textarea.form-control {
     font-size: 1rem;
   }
 
-  .nav-licitaradar {
+  .nav-licitagps {
     padding: 0.55rem 1.1rem;
     font-size: 0.95rem;
   }
@@ -2690,41 +2684,41 @@ textarea.form-control {
     padding: 1.5rem 1.35rem;
   }
 
-  .licitaradar-section {
+  .licitagps-section {
     padding: 0.5rem 0 3.5rem;
   }
 
-  .licitaradar-card {
+  .licitagps-card {
     padding: 1.75rem 1.35rem;
     border-radius: 20px;
   }
 
-  .licitaradar-title {
+  .licitagps-title {
     font-size: 1.6rem;
   }
 
-  .licitaradar-desc {
+  .licitagps-desc {
     font-size: 0.96rem;
   }
 
-  .licitaradar-features li {
+  .licitagps-features li {
     font-size: 0.92rem;
     align-items: flex-start;
   }
 
-  .licitaradar-actions {
+  .licitagps-actions {
     flex-direction: column;
     align-items: stretch;
     gap: 1rem;
   }
 
-  .licitaradar-cta {
+  .licitagps-cta {
     width: 100%;
     text-align: center;
     padding: 0.95rem 1.25rem;
   }
 
-  .licitaradar-wa-link {
+  .licitagps-wa-link {
     justify-content: center;
     align-self: center;
   }

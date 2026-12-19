@@ -214,7 +214,7 @@ function buildPortfolioWithLogo() {
 
   // Footer page 1
   line(p1, 40, 60, 555, 60, 0.2, 0.3, 0.4);
-  text(p1, 'Argolo Consultoria e Tecnologia | WhatsApp: (11) 96639-8871 | contato@argoloconsultotec.com.br', 'F1', 8.5, 40, 42, 0.6, 0.7, 0.8);
+  text(p1, 'Argolo Consultoria e Tecnologia | WhatsApp: (11) 96639-8871 | brunoargolo2@gmail.com', 'F1', 8.5, 40, 42, 0.6, 0.7, 0.8);
   text(p1, 'Pagina 1 de 2', 'F2', 9, 500, 42, 0, 0.82, 1);
 
   builder.createPage(p1);
@@ -276,11 +276,10 @@ function buildPortfolioWithLogo() {
   strokeRect(p2, 40, 80, 515, 160, 0, 0.82, 1, 1.2);
   text(p2, 'CANAIS OFICIAIS PARA ATENDIMENTO E CONTRATACAO', 'F2', 12, 60, 218, 0, 0.82, 1);
   text(p2, 'Entre em contato para um diagnostico gratuito e sem compromisso:', 'F1', 9.5, 60, 198, 0.85, 0.9, 0.95);
-  text(p2, 'WHATSAPP OFICIAL:  (11) 96639-8871', 'F2', 11, 60, 175, 0.2, 0.95, 0.5);
-  text(p2, 'E-MAIL COMERCIAL:   contato@argoloconsultotec.com.br', 'F2', 11, 60, 155, 0, 0.82, 1);
-  text(p2, 'INSTAGRAM OFICIAL:  @consultoriaargolo', 'F2', 11, 60, 135, 1, 0.4, 0.7);
-  text(p2, 'ATENDIMENTO:        Segunda a Sexta, das 08h as 18h | Todo o Brasil (Online e Presencial)', 'F1', 9, 60, 112, 0.7, 0.75, 0.85);
-  text(p2, 'Argolo Consultoria e Tecnologia - Tecnologia com IA e Assessoria Completa MEI', 'F3', 8.5, 60, 95, 0.5, 0.55, 0.65);
+  text(p2, 'WHATSAPP OFICIAL:  (11) 96639-8871', 'F2', 11, 60, 172, 0.2, 0.95, 0.5);
+  text(p2, 'E-MAIL COMERCIAL:   brunoargolo2@gmail.com', 'F2', 11, 60, 148, 0, 0.82, 1);
+  text(p2, 'ATENDIMENTO:        Segunda a Sexta, das 08h as 18h | Todo o Brasil (Online e Presencial)', 'F1', 9, 60, 120, 0.7, 0.75, 0.85);
+  text(p2, 'Argolo Consultoria e Tecnologia - Tecnologia com IA e Assessoria Completa MEI', 'F3', 8.5, 60, 98, 0.5, 0.55, 0.65);
 
   // Footer page 2
   line(p2, 40, 60, 555, 60, 0.2, 0.3, 0.4);
